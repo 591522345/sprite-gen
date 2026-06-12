@@ -1,7 +1,8 @@
-# Sprite Gen — AI-Powered RPG Character Sprite Generator
+# 星露谷风格四向/八向移动帧自动化技能
 
-Claude Code skill for generating top-down pixel-art RPG character movement sprites
-(4-directional / 8-directional walking cycles) via cloud AI APIs.
+Claude Code skill for generating Stardew Valley-style top-down pixel-art RPG
+character movement sprites (4-directional / 8-directional walking cycles)
+via cloud AI APIs.
 
 ## Installation
 

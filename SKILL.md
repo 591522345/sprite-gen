@@ -1,13 +1,14 @@
 ---
-name: sprite-gen
-description: Use when the user wants to generate pixel art RPG character sprites with 4-directional or 8-directional movement frames, create sprite sheets, batch-generate walking animation frames via AI image APIs (即梦 or OpenAI), or mentions 精灵帧/角色动画/运动帧/sprite sheet/像素角色/游戏角色生成.
+name: stardew-valley-movement-frames
+description: Use when the user wants to generate Stardew Valley-style pixel art RPG character sprites with 4-directional or 8-directional movement frames, create sprite sheets, batch-generate walking animation frames via AI image APIs (即梦 or OpenAI), or mentions 星露谷风格/精灵帧/角色动画/运动帧/sprite sheet/像素角色/游戏角色生成/四向移动/八向移动.
 ---
 
-# Sprite Generation (精灵帧生成)
+# 星露谷风格四向/八向移动帧自动化技能
 
-Generate top-down pixel-art RPG character movement sprites. Supports 4-directional
-or 8-directional walking cycles with configurable frame count, using cloud AI
-image APIs (即梦 by ByteDance, or OpenAI DALL-E) with automated post-processing.
+Generate Stardew Valley-style top-down pixel-art RPG character movement sprites.
+Supports 4-directional or 8-directional walking cycles with configurable frame
+count, using cloud AI image APIs (即梦 by ByteDance, or OpenAI DALL-E) with
+automated post-processing.
 
 ---
 
